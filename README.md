@@ -27,6 +27,5 @@
 
 <h2 align="left">:heart: Let's get connected:</h2>
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![X](https://img.shields.io/badge/-X-black?style=flat-square&logo=x&logoColor=white)](https://x.com/YOUR_X)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-mahmoud-morsy)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mostafamorsy.55@gmail.com)
